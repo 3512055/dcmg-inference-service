@@ -8,3 +8,5 @@ weights/
 *.onnx
 *.pt
 .DS_Store
+data/
+labs/
